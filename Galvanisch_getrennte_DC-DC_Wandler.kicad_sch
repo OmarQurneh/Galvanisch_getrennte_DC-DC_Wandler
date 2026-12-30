@@ -1,0 +1,224 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "9d430379-ed9b-4c22-af92-c64ec1d28409")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 201.93 34.29)
+		(size 41.91 19.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "06625d02-b3b5-4c99-a5e1-359a5913c7a6")
+		(property "Sheetname" "SN6507 STAGE"
+			(at 201.93 33.5784 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "SN6507_STAGE.kicad_sch"
+			(at 201.93 53.9246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Galvanisch_getrennte_DC-DC_Wandler"
+				(path "/9d430379-ed9b-4c22-af92-c64ec1d28409"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 200.66 88.9)
+		(size 41.91 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "30b5a6aa-ffb3-4b3f-95cc-15d54cec6494")
+		(property "Sheetname" "post-regulator"
+			(at 200.66 88.1884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "post-regulator.kicad_sch"
+			(at 200.66 112.3446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Galvanisch_getrennte_DC-DC_Wandler"
+				(path "/9d430379-ed9b-4c22-af92-c64ec1d28409"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 31.75 73.66)
+		(size 39.37 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "50b493a5-1916-488b-b949-e4849e5703b5")
+		(property "Sheetname" "Auxilliary_5V_supply"
+			(at 31.75 72.9484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "untitled.kicad_sch"
+			(at 31.75 94.5646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Galvanisch_getrennte_DC-DC_Wandler"
+				(path "/9d430379-ed9b-4c22-af92-c64ec1d28409"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 30.48 33.02)
+		(size 40.64 19.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "582fddde-75d3-4fc4-a2ab-61a0f7134dc4")
+		(property "Sheetname" "Input stage"
+			(at 30.48 32.3084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Input_Stage.kicad_sch"
+			(at 30.48 52.6546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Galvanisch_getrennte_DC-DC_Wandler"
+				(path "/9d430379-ed9b-4c22-af92-c64ec1d28409"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 31.75 110.49)
+		(size 39.37 19.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "acb4093a-b454-48ba-8097-bb6032b53c2e")
+		(property "Sheetname" "Pre-Regulator(LM5177)"
+			(at 31.75 109.7784 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Pre-Regulator(LM5177).kicad_sch"
+			(at 31.75 130.1246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Galvanisch_getrennte_DC-DC_Wandler"
+				(path "/9d430379-ed9b-4c22-af92-c64ec1d28409"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
